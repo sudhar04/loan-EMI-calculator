@@ -6,7 +6,7 @@ A modern, responsive Loan EMI Calculator built using **React, TypeScript, Vite, 
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** https://loan-emi-calculator1.vercel.app/
+🔗 **Live Website:** https://loan-emi-calculator1.vercel.app
 
 💻 **GitHub Repository:** https://github.com/sudhar04/loan-EMI-calculator
 
@@ -42,15 +42,9 @@ A modern, responsive Loan EMI Calculator built using **React, TypeScript, Vite, 
 
 ## 📸 Application Preview
 
-<!-- Add your project screenshots here -->
-
 ### 🖥️ Desktop View
 
-Add your desktop screenshot here.
-
-### 📱 Mobile View
-
-Add your mobile screenshot here.
+![Loan EMI Calculator Desktop Preview](./screenshots/desktop-preview.png)
 
 ---
 
