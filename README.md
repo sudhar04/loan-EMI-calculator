@@ -1,75 +1,206 @@
-# React + TypeScript + Vite
+# 💰 Loan EMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Loan EMI Calculator built using **React, TypeScript, Vite, and Tailwind CSS**. It helps users calculate their monthly loan instalments, total interest, and total repayment amount based on their loan details.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+🔗 **Live Website:** Add your deployed website link here
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+💻 **GitHub Repository:** https://github.com/sudhar04/loan-EMI-calculator
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- 💵 **Loan Amount Input** – Enter the required loan principal amount.
+- 📊 **Interest Rate Input** – Specify the annual interest rate.
+- 📅 **Loan Tenure** – Enter the repayment duration in years.
+- 🧮 **Monthly EMI Calculation** – Calculate monthly instalments using the standard EMI formula.
+- 📈 **Total Interest** – View the total interest payable throughout the loan period.
+- 💳 **Total Payment** – Calculate the complete repayment amount, including principal and interest.
+- ✅ **Input Validation** – Prevent invalid values and display appropriate error messages.
+- 🔄 **Reset Functionality** – Clear all inputs and calculation results.
+- 📱 **Responsive Design** – Optimized for mobile, tablet, laptop, and desktop screens.
+- ⚡ **Fast Performance** – Powered by Vite and React.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ Tech Stack
 
+| Technology | Purpose |
+|---|---|
+| ⚛️ React.js | Frontend development |
+| 📘 TypeScript | Type safety |
+| ⚡ Vite | Development and build tool |
+| 🎨 Tailwind CSS v4 | Styling and responsive design |
+| 🧩 Lucide React | Icons |
+| 🔧 Git & GitHub | Version control |
+
+---
+
+## 📸 Application Preview
+
+<!-- Add your project screenshots here -->
+
+### 🖥️ Desktop View
+
+Add your desktop screenshot here.
+
+### 📱 Mobile View
+
+Add your mobile screenshot here.
+
+---
+
+## 🧮 EMI Calculation Formula
+
+The application uses the standard Equated Monthly Instalment (EMI) formula:
+
+**EMI = [P × R × (1 + R)^N] / [(1 + R)^N - 1]**
+
+Where:
+
+- **P** = Principal loan amount
+- **R** = Monthly interest rate (Annual interest rate / 12 / 100)
+- **N** = Total number of monthly instalments
+
+### 📌 Additional Calculations
+
+**Total Payment = Monthly EMI × Number of Months**
+
+**Total Interest = Total Payment - Principal Amount**
+
+The application also handles zero-interest loans separately.
+
+---
+
+## 📂 Project Structure
+
+```text
+loan-emi-calculator/
+│
+├── src/
+│   ├── components/
+│   │   ├── CalculatorForm.tsx
+│   │   ├── EmiResult.tsx
+│   │   └── Header.tsx
+│   │
+│   ├── utils/
+│   │   └── calculateEMI.ts
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚙️ Installation & Setup
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Follow these steps to run the project locally.
 
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/sudhar04/loan-EMI-calculator.git
 ```
+
+### 2️⃣ Navigate to the project directory
+
+```bash
+cd web-app
+```
+
+### 3️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+### 4️⃣ Start the development server
+
+```bash
+npm run dev
+```
+
+### 5️⃣ Open in your browser
+
+```text
+http://localhost:5173/
+```
+
+---
+
+## 🏗️ Production Build
+
+To create an optimized production build:
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+---
+
+## 🧪 Test Scenarios
+
+| Loan Amount | Interest Rate | Tenure |
+|---:|---:|---:|
+| ₹5,00,000 | 10% | 5 Years |
+| ₹2,00,000 | 5% | 3 Years |
+| ₹1,20,000 | 0% | 2 Years |
+| ₹10,00,000 | 12% | 10 Years |
+
+---
+
+## 📱 Responsive Design
+
+The application is designed to provide a consistent user experience across different devices:
+
+- 📱 Mobile Phones
+- 📲 Tablets
+- 💻 Laptops
+- 🖥️ Desktop Screens
+
+---
+
+## 🎯 Project Objective
+
+The objective of this project is to develop a simple, user-friendly financial calculator that helps users estimate monthly loan repayments and understand the overall cost of borrowing.
+
+---
+
+## ⚠️ Disclaimer
+
+This calculator provides estimated loan repayment values for informational and financial planning purposes only. Actual EMI amounts may vary depending on lender policies, processing fees, additional charges, and loan terms.
+
+---
+
+## 👨‍💻 Developer
+
+**Sudharsanan R.**
+
+Junior Frontend Developer | Full Stack Developer
+
+- 🌐 Portfolio: https://sudharsanan-portfolio.web.app
+- 💼 LinkedIn: https://linkedin.com/in/sudharsanan-r-developer
+- 🐙 GitHub: https://github.com/sudhar04
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
+
+**Built with ❤️ using React, TypeScript, and Tailwind CSS.**
